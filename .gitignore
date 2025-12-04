@@ -1,0 +1,42 @@
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Database
+vuln.db
+*.db
+
+# Logs
+logs/
+*.log
+
+# Uploads
+uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment
+.env
+.env.local
